@@ -19,7 +19,7 @@ import sys
 
 # The judged text: the formula condensed to fit the gate (1-1000 chars).
 ENTRY = """MILO: Orange Cat, Rain Lantern. LOCK, verbatim every shot: Milo, small orange tabby kitten, round face, big amber eyes, white chest/muzzle, pink nose, dark-orange striped short tail, 3D Pixar fur, head 1/3 of body. PROMPT: [LOCK]+action+place+light+camera+style; NEG no 2nd cat/text/warped paws.
-FLOW: ref sheet front/side/back, seed locked > 8-shot board > i2v fixed seed 5s 24fps > upscale > grade > mix > lock-check/shot.
+FLOW: ref sheet front/side/back, seed locked > 8-shot board > i2v fixed seed 5s 24fps > lock-check/shot > upscale > grade > mix.
 TOOLS: Midjourney/Flux stills; Kling 2.1/Veo 3 i2v, seed 7, 24fps, 1080p; Topaz 4K; DaVinci grade.
 SCENES: S1 rain street, Milo under eaves; S2 puddle reflects lantern glow; S3 first lantern lights; S4 carries lantern, rain eases; S5 light paints wet cobbles; S6 lantern held high, street wakes; S7 windows answer; S8 finale: glow, Milo asleep beside it, rain stops.
 SOUND: rain -18dB always; hum 60Hz; music-box A minor, same motif; soft mews only.
